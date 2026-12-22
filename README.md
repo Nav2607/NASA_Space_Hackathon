@@ -16,8 +16,6 @@ pip install -r backend/requirements.txt
 python -m uvicorn backend.api.main:app --port 8000
 ```
 
-Open **http://localhost:8000/**. One server provides both the web app and the API. Interactive API docs are at http://localhost:8000/docs.
-
 Tests: `pip install -r backend/requirements-dev.txt` then `python -m pytest backend/tests`.
 
 ## How it works
